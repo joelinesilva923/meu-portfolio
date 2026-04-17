@@ -4,13 +4,13 @@ const meusProjetos = [
         nome: "Meu Portfolio",
         imagem: './projeto.png',
         techs: ["HTML","CSS","JS"],
-        repo: "https://github.com/seuusuario/projeto1"
+        repo: "https://github.com/joelinesilva923/meu-portfolio"
     },
     {
         nome: "Meu Portfolio React",
         imagem: './projeto.png',
         techs: ["REACT","Vite"],
-        repo: "https://github.com/seuusuario/projeto1"
+        repo: "https://github.com/joelinesilva923/meu-portfolio-react"
     }
 ];
 
